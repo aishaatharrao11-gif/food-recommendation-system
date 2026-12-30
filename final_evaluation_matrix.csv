@@ -1,0 +1,5 @@
+persona,budget_ok,diet_ok,precision@k,recall@k,f1@k,taste_hit@k,avg_pantry,diversity,latency_ms,edge_case_pass_rate
+Budget Veg Spicy,1.0,1.0,1.0,0.009,0.0178,1.0,0.326,0.2326,24.43,1.0
+Sweet Treat,1.0,1.0,1.0,0.0029,0.0058,1.0,0.564,0.2322,23.47,1.0
+Non-Veg Savory,1.0,1.0,1.0,0.0111,0.022,1.0,0.182,0.2484,23.96,1.0
+MEAN / OVERALL,1.0,1.0,1.0,0.0077,0.0152,1.0,0.3573,0.2377,23.95,1.0
