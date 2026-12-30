@@ -1,0 +1,5 @@
+*.zip
+*.csv
+!outputs/final_evaluation_matrix.csv
+__pycache__/
+.ipynb_checkpoints/
